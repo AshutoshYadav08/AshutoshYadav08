@@ -79,7 +79,7 @@ A coding contest platform with contest management and online code evaluation wor
 
 ## Connect
 
-- Portfolio: https://ashutosh.yadav.com
+- Portfolio: https://ashutoshyadav.com
 - LinkedIn: https://www.linkedin.com/in/ashutosh-yadav--
 
 ---
