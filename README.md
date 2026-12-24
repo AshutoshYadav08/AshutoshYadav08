@@ -75,15 +75,12 @@ A coding contest platform with contest management and online code evaluation wor
 
 ## Problem Solving
 
-- **LeetCode:** [View profile](https://leetcode.com/u/AshutoshYadav08/)
-- **Codeforces:** [View profile](https://codeforces.com/profile/AshutoshYadav08)
-- **Codolio:** [View coding profile](https://codolio.com/profile/AshutoshYadav)
+- [Codolio coding profile](https://codolio.com/profile/AshutoshYadav)
 
 ## Connect
 
-- Portfolio: https://ashutoshyadav.com
+- Portfolio: https://ashutosh.yadav.com
 - LinkedIn: https://www.linkedin.com/in/ashutosh-yadav--
-- Email: [Add your preferred public email]
 
 ---
 
